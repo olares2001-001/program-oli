@@ -1,15 +1,15 @@
 {
  "id": "./",
- "name": "Bardzo fajny program Oli do ćwiczeń",
- "short_name": "Program Oli",
+ "name": "BFPONS",
+ "short_name": "BFPONS",
  "description": "Plan treningów, siłownia i historia",
  "lang": "pl",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
- "background_color": "#1d4ed8",
- "theme_color": "#1d4ed8",
+ "background_color": "#dfe4fb",
+ "theme_color": "#dfe4fb",
  "icons": [
   {
    "src": "ikona-192.png",
